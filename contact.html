@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تواصل معنا | NASSAR SMP</title>
+
+    <meta name="description" content="تواصل مع NASSAR SMP لحجز استشارتك في تقنية صبغة فروة الرأس SMP.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/comparison.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="site-header">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container-fluid px-lg-4">
+
+                <a class="navbar-brand" href="home.html">
+
+                    <div class="brand-logo">NR</div>
+
+                    <div class="brand-info">
+                        <h2>NASSAR SMP</h2>
+                        <span>SCALP MICROPIGMENTATION</span>
+                    </div>
+
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-label="Toggle navigation">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="home.html">الرئيسية</a></li>
+                        <li class="nav-item"><a class="nav-link" href="home.html#team">عن الفريق</a></li>
+                        <li class="nav-item"><a class="nav-link" href="results.html?category=baldness#results">حالات الصلع</a></li>
+                        <li class="nav-item"><a class="nav-link" href="results.html?category=density#results">التكثيف</a></li>
+                        <li class="nav-item"><a class="nav-link" href="results.html?category=scar#results">إصلاح الندبات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="comparison.html">المقارنة</a></li>
+                        <li class="nav-item"><a class="nav-link" href="home.html#awards">الدورات والجوائز</a></li>
+                         <li class="nav-item">
+                            <a class="nav-link" href="faq.html">الأسئلة الشائعة</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">تواصل معنا</a></li>
+                    </ul>
+
+                    <a href="https://wa.me/966595403494" target="_blank" rel="noopener" class="header-book">
+
+                        <i class="far fa-calendar-alt"></i>
+
+                        حجز استشارة
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="contact-section pt-5" id="contact">
+
+            <div class="container-fluid contact-container">
+
+                <div class="section-heading">
+                    <h1>تواصل معنا</h1>
+                    <div class="heading-subtitle"><span>CONTACT US</span></div>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-cards">
+
+                        <a href="https://wa.me/966595403494" target="_blank" rel="noopener" class="contact-card">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h3>واتساب</h3>
+                                <p>احجز استشارتك وتواصل معنا مباشرة</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.instagram.com/nassar.smp/" target="_blank" rel="noopener" class="contact-card">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <h3>إنستجرام</h3>
+                                <p>@nassar.smp - شاهد أحدث النتائج</p>
+                            </div>
+                        </a>
+
+                        <a href="results.html" class="contact-card">
+                            <i class="fas fa-images"></i>
+                            <div>
+                                <h3>نتائج أعمالنا</h3>
+                                <p>شاهد حالات قبل وبعد</p>
+                            </div>
+                        </a>
+
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <h2>احجز استشارتك</h2>
+
+                        <label for="cName">الاسم</label>
+                        <input type="text" id="cName" required placeholder="اكتب اسمك">
+
+                        <label for="cPhone">رقم الهاتف</label>
+                        <input type="tel" id="cPhone" required placeholder="01XXXXXXXXX">
+
+                        <label for="cService">نوع الحالة</label>
+                        <select id="cService">
+                            <option>حالات الصلع</option>
+                            <option>التكثيف</option>
+                            <option>إصلاح الندبات</option>
+                            <option>استشارة عامة</option>
+                        </select>
+
+                        <label for="cMsg">رسالتك</label>
+                        <textarea id="cMsg" rows="4" placeholder="اكتب تفاصيل حالتك (اختياري)"></textarea>
+
+                        <button type="submit" class="cta-button">
+                            إرسال عبر واتساب
+                            <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/comparison.js"></script>
+    <script>
+     document.getElementById("contactForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    var t = "السلام عليكم، أريد حجز استشارة%0Aالاسم: " + encodeURIComponent(cName.value) +
+        "%0Aالهاتف: " + encodeURIComponent(cPhone.value) +
+        "%0Aنوع الحالة: " + encodeURIComponent(cService.value) +
+        (cMsg.value ? "%0Aالرسالة: " + encodeURIComponent(cMsg.value) : "");
+
+    window.open("https://wa.me/966595403494?text=" + t, "_blank");
+
+    this.reset();
+});
+    </script>
+
+</body>
+
+</html>
